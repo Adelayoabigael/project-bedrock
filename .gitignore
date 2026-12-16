@@ -1,0 +1,12 @@
+**/.terraform/
+**/.terraform-emulator/
+*.tfstate
+*.tfstate.*
+emulator.tfstate*
+terraform/emulator_override.tf
+.terraform.lock.hcl
+
+*.pem
+*.key
+.env
+.DS_Store
